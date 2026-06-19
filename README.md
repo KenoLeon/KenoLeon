@@ -1,6 +1,8 @@
 # Keno Leon
 
-**Early-Operationalizer** — I enter technical domains before they normalize and leave a paper trail.
+## AI ENGINEER - QUANT - RESEARCHER
+
+AI Systems • Quant Finance • Forecasting • Python • Ethereum Infrastructure
 
 | Domain | Evidence |
 |---|---|
