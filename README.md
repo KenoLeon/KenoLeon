@@ -9,7 +9,7 @@ AI Systems • Quant Finance • Forecasting • Python • Ethereum Infrastruct
 | Machine consciousness (CAI) | 22-part series · published book · running Python implementations · **2018** |
 | Ethereum / Solidity | 43-star repo · book · 12-part series · live exploit forensics · **2017** |
 | Numerai quant tournament | 9 years live weekly ML scoring · 100+ models · **2017** |
-| LLM application tooling | BubbleUI · Context-Kit · shipped products · **2023** |
+| LLM application tooling | BubbleUI · Context-Kit · shipped products |
 
 ---
 
