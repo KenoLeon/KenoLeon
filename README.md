@@ -1,8 +1,8 @@
 # Keno Leon
 
-## AI ENGINEER - QUANT - RESEARCHER
-
 Software Engineer, AI/ML Engineer, and Quant Systems Developer · Writer · Python · Solidity · UI/UX
+
+Resume: [Plain Text](https://www.k3no.com/colateral/Keno_Leon_Resume_2026.txt) · [PDF](https://www.k3no.com/colateral/Keno_Leon_Resume_2026.pdf) · [Markdown](https://www.k3no.com/colateral/Keno_Leon_Resume_2026.md)
 
 | Domain | Evidence |
 |---|---|
