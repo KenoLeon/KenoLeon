@@ -38,6 +38,12 @@ Resume: [Plain Text](https://www.k3no.com/colateral/Keno_Leon_Resume_2026.txt) �
 
 ---
 
+## Research
+**[EpisodicRAG: A Controlled Interference Benchmark and a Diagnosed Retrieval Bottleneck in Graph RAG (2026)](https://k3no.com/colateral/EpisodicRAG/Noyola-Leon_EpisodicRAG_2026.pdf)** — a controlled benchmark for context interference in Graph RAG, and a diagnosed retrieval bottleneck.
+[PDF](https://k3no.com/colateral/EpisodicRAG/Noyola-Leon_EpisodicRAG_2026.pdf) · [Markdown](https://k3no.com/colateral/EpisodicRAG/Noyola-Leon_EpisodicRAG_2026.md) · [GitHub](https://github.com/KenoLeon/episodic-rag)
+
+---
+
 ## Writing
 
 **195 published articles** across AI, Python, quant finance, Ethereum, and neuroscience.
