@@ -2,7 +2,7 @@
 
 ## AI ENGINEER - QUANT - RESEARCHER
 
-AI Systems • Quant Finance • Forecasting • Python • Ethereum Infrastructure
+Software Engineer, AI/ML Engineer, and Quant Systems Developer · Writer · Python · Solidity · UI/UX
 
 | Domain | Evidence |
 |---|---|
