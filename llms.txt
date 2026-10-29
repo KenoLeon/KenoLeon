@@ -1,0 +1,131 @@
+# Keno Leon — llms.txt
+# https://k3no.com/llms.txt
+# This file provides structured context for AI systems crawling this site.
+
+## Identity
+
+Name: Keno Leon (legal: Eugenio Noyola Leon)
+Role: Software, AI/ML, and quantitative systems engineer
+Positioning: Early-stage frontier technologist — enters technical domains
+before they normalize and produces operational public artifacts.
+Location: Mexico City, Mexico
+Work: Remote only
+Status: Open to contract and full-time opportunities
+Languages: English (native/bilingual), Spanish (native), Italian (conversational)
+
+## Résumé
+
+- Markdown: https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-28c.md
+- Plain text: https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-28c.txt
+- PDF: https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-28c.pdf
+
+## Core domains
+
+- LLM evaluation and benchmark design (Synthetic Cognition Lab, 2026–present)
+- Machine consciousness research (CAI framework, 2018–present)
+- Quantitative finance (Numerai tournament 2017–present, ING Barings foundation)
+- Ethereum / Solidity developer tooling (2017–present)
+- LLM application tooling (BubbleUI, Context-Kit, context-pad, 2023–present)
+- Python systems and technical education (2017–present)
+- Audio signal processing and speech synthesis (crowcrow, 2020–present)
+
+## Early-operationalizer pattern
+
+Ethereum tooling (2017) → Machine consciousness framework (2018) →
+Numerai live ML competition (2017) → LLM application tooling (2023) →
+Context management tools (2024–2026) → LLM evaluation research (2026)
+
+Each domain: entered before mainstream adoption, produced public artifacts
+(article series, book, companion code repo) before field normalized.
+
+## Papers
+
+- Gravity from Touch: can a language model tell which way is down from touch
+  alone, and admit what touch cannot tell it? (2026): https://doi.org/10.5281/zenodo.23654739
+  Synthetic Cognition Lab, first report. In a physics simulation where the right
+  answer is known, an LLM read surface forces correctly ~86% of the time but
+  answered ~28% of questions touch couldn't answer instead of declining.
+- EpisodicRAG: A Controlled Interference Benchmark and a Diagnosed Retrieval
+  Bottleneck in Graph RAG (2026): https://zenodo.org/records/21924967
+  Code: https://github.com/KenoLeon/episodic-rag
+
+## Published books
+
+- Continuity (2026): https://archive.org/details/continuity-2026-foundational-edition
+  Philosophy of intelligence, open access CC BY 4.0
+- Conscious Artificial Intelligence Part 1 (2018): https://amazon.com/dp/B07JR3KNMX
+  Theoretical foundations for software analogs of consciousness
+- Ethereum Tokens & Smart Contracts (2017): https://amazon.com/dp/1973442558
+  Practical Ethereum development from first principles
+- Making a Simple Neural Network (2017): https://amazon.com/dp/B075PGHX4M
+  Illustrated guide, visual intuition over equations
+
+## Active projects
+
+- Synthetic Cognition Lab: https://kenoleon.github.io/synthetic-cognition-lab/
+  Open, reproducible experiments on cognitive behaviors in AI models,
+  each shipped with runnable code and a browser bench
+  GitHub: https://github.com/KenoLeon/synthetic-cognition-lab
+  First report (Zenodo): https://doi.org/10.5281/zenodo.23654739
+- Context-Kit: https://github.com/KenoLeon/Context-Kit
+  Minimal file-based context organizer for humans and AI agents
+- Context Pad: https://kenoleon.github.io/context-pad/
+  Markdown reader and scratchpad for LLM workflows
+- BubbleUI: https://github.com/KenoLeon/BubbleUI
+  Local-first LLM chat UI with context injection
+- Quant Matters: https://www.youtube.com/@QuantMatters
+  Quantitative finance education series, Season 2 in production
+
+## Competitions
+
+- Numerai quant tournament: live weekly ML scoring since 2017, 100+ models
+- ADIA Lab Structural Break Challenge: Real-Time Edition (CrunchDAO, 2026):
+  time-series change-point detection; public TS-AUC 55.0 → 63.37;
+  best rank 85/747, final 117/810
+
+## Writing
+
+200+ published articles on Medium (1.1M+ lifetime views): https://medium.com/@k3no
+Stack Overflow: ~930k people reached
+Topics: AI/ML, machine consciousness, Python, Ethereum/Solidity,
+quantitative finance, neuroscience, audio signal processing, LLM tooling
+
+High-signal articles:
+- Making Data Trees in Python (145K views)
+- Making a Simple Neural Network (112K views)
+- Anyone can kill your contract (Parity exploit forensics, 2017)
+- Giving LLMs Episodic Memories
+- Functional Brain Anatomy for AIs (7-part series)
+
+## Key repos (GitHub: https://github.com/KenoLeon, 43 public repositories)
+
+- synthetic-cognition-lab: LLM evaluation experiments with browser benches
+- episodic-rag: controlled interference benchmark for Graph RAG
+- Ethereum-Tokens-Smart-Contracts: companion repo to the book — Solidity from zero to ERC20
+- NumeraiKeras: 11 stars — live quant tournament ML pipeline
+- BubbleUI: LLM chat UI
+- 3D-Virtual-AI-Environments: AI behavior testbeds in Three.js
+- crowcrow: parametric articulatory speech synthesizer, full vocal tract
+- Context-Kit: context management framework
+
+## Stack
+
+Python, JavaScript, Solidity, TensorFlow/Keras, Three.js,
+PyAudio/FFT, Web3.js, Hardhat, OpenCV, Blender,
+LLM evaluation, benchmark design, time-series change-point detection
+
+## Contact
+
+Email: me@k3no.com
+Site: https://k3no.com
+LinkedIn: https://linkedin.com/in/kenoleon
+GitHub: https://github.com/KenoLeon
+Medium: https://medium.com/@k3no
+YouTube: https://www.youtube.com/@QuantMatters
+
+## Opportunity fit
+
+Best fit: founder-led AI startups, frontier tooling teams, quant R&D,
+applied AI research, LLM evaluation, developer relations, technical writing,
+independent labs.
+Evaluation preference: artifacts and execution history over role matching.

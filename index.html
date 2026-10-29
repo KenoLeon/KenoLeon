@@ -3,66 +3,159 @@
 
 <head>
   <meta charset="UTF-8">
-  <title>Eugenio Noyola Leon ( Keno )</title>
+  
+<!-- AI Engineer | Quant Systems | Python | Ethereum | 4 Books · 200+ Articles · 43 Repos · Live ML Scoring since 2017 -->
+
+  <title>Keno Leon — AI Engineer · Quant · Writer · Researcher</title>
+  <meta name="description" content="Keno Leon — software engineer, AI/ML engineer, and quantitative systems developer. 200+ articles, 4 books, 43 repos. Mexico City, remote.">
+  <meta name="keywords" content="AI researcher, machine consciousness, quantitative finance, Python, Ethereum, Solidity, LLM, technical writing, Numerai, Mexico City, remote">
+  <meta property="og:title" content="Keno Leon — Software Engineer, AI/ML Engineer, Quant">
+  <meta property="og:description" content="Software engineer, AI/ML engineer, and quantitative systems developer. 200+ articles, 4 books, 43 repos. Open to remote contract and full-time opportunities.">
+  <meta property="og:url" content="https://k3no.com">
+  <meta name="author" content="Keno Leon / Eugenio Noyola Leon">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
-  <!-- CSS only -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-wEmeIV1mKuiNpC+IOBjI7aAzPcEZeedi5yW5f2yOq55WWLwNGmvvx4Um1vskeMj0" crossorigin="anonymous">
-  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
-    integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" /> -->
-  <link rel="stylesheet prefetch" href="css/mainV2.css">
-  <!-- CSS -->
-
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 
   <script type="text/javascript">
-  function sort(item) {
-    if (item == 'all') {
-      var elements = document.getElementsByClassName('sort');
-      for (var i=0, im=elements.length; im>i; i++) {
-          elements[i].style.display = 'initial';
-      }} else {
-        var elements = document.getElementsByClassName('sort');
-        for (var i=0, im=elements.length; im>i; i++) {
-            elements[i].style.display = 'none';
-        }
-        var showElements = document.getElementsByClassName(item);
-        for (var i=0, im=showElements.length; im>i; i++) {
-            showElements[i].style.display = 'initial';
-        }
-      }
+  // Theme: the visitor's saved choice wins; otherwise follow the system setting.
+  (function() {
+    var saved = localStorage.getItem('theme');
+    if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.setAttribute('data-theme', 'dark');
     }
+  })();
 
+  function toggleTheme() {
+    var html = document.documentElement;
+    var isDark = html.getAttribute('data-theme') === 'dark';
+    if (isDark) {
+      html.removeAttribute('data-theme');
+      localStorage.setItem('theme', 'light');
+    } else {
+      html.setAttribute('data-theme', 'dark');
+      localStorage.setItem('theme', 'dark');
+    }
+    updateToggleIcon();
+  }
+
+  function updateToggleIcon() {
+    var btn = document.getElementById('theme-toggle');
+    if (!btn) return;
+    var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    btn.innerHTML = isDark
+      ? '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/></svg>'
+      : '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278"/></svg>';
+    btn.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+  }
+
+  document.addEventListener('DOMContentLoaded', updateToggleIcon);
+
+  // Article filter: 'all' or one category class (sortAI, sortPython, ...).
+  // Keeps the filter button at the same spot on screen, so the view doesn't jump.
+  function sort(item) {
+    var anchor = document.querySelector('.sorter');
+    var before = anchor.getBoundingClientRect().top;
+    var elements = document.getElementsByClassName('sort');
+    for (var i = 0; i < elements.length; i++) {
+      var show = item == 'all' || elements[i].classList.contains(item);
+      elements[i].style.display = show ? '' : 'none';
+    }
+    window.scrollBy(0, anchor.getBoundingClientRect().top - before);
+  }
   </script>
 
-
-
   <style type="text/css">
+    :root {
+      --bg:        #F5F0E8;
+      --fg:        #2C2C2A;
+      --fg-muted:  #888780;
+      --fg-body:   #5F5E5A;
+      --link:      #3385cc;
+      --link-hover:#66b2ff;
+      --sorter-bg: #cad3db;
+      --sorter-fg: #787878;
+      --list-item-bg: #F5F0E8;
+    }
+
+    [data-theme="dark"] {
+      --bg:        #1C1C1A;
+      --fg:        #E8E4DC;
+      --fg-muted:  #888780;
+      --fg-body:   #B8B5AF;
+      --link:      #66b2ff;
+      --link-hover:#99ccff;
+      --sorter-bg: #2E2E2C;
+      --sorter-fg: #B8B5AF;
+      --list-item-bg: #1C1C1A;
+    }
+
     body {
-      background: #d6d6d6 !important;
+      background: var(--bg) !important;
+      color: var(--fg-body);
+      transition: background 0.2s ease, color 0.2s ease;
     }
 
     .list-group-item {
-      background-color: #d6d6d6 !important;
+      background-color: var(--list-item-bg) !important;
+      color: var(--fg-body) !important;
+      border-color: rgba(128,128,128,0.15) !important;
     }
 
-    .sorter{
-      color: #787878;
-      background-color: #cad3db;
-      border-color: #787878;
+    .sorter {
+      color: var(--sorter-fg);
+      background-color: var(--sorter-bg);
+      border-color: var(--sorter-fg);
     }
 
-    .resume a {    
-    color: #3385cc; /* darker baby blue */
-    text-decoration: none;
-    transition: color 0.2s ease;
+    .resume a {
+      color: var(--link);
+      text-decoration: none;
+      transition: color 0.2s ease;
     }
 
     .resume a:hover {
-      color: #66b2ff; /* baby blue */
+      color: var(--link-hover);
       text-decoration: underline;
     }
+
+    /* dark mode: override Bootstrap's link-dark so article links stay readable */
+    [data-theme="dark"] .link-dark {
+      color: var(--fg-body) !important;
+    }
+    [data-theme="dark"] .link-dark:hover {
+      color: var(--fg) !important;
+    }
+
+    /* toggle button */
+    #theme-toggle {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--fg-muted);
+      padding: 0;
+      line-height: 1;
+      vertical-align: middle;
+    }
+    #theme-toggle:hover { color: var(--fg); }
+
+    .theme-bar { display: flex; justify-content: flex-end; padding: 0.6rem 1rem 0 0; }
+
+    /* header */
+    .site-header { font-family: Georgia, 'Times New Roman', serif; padding: 0.5rem 0 1rem 0; }
+    .site-name { color: var(--fg); font-size: 3rem; font-weight: 700; letter-spacing: -1px; line-height: 1.1; }
+    .site-title { font-size: 0.9rem; color: var(--fg-muted); letter-spacing: 4px; margin-top: 8px; }
+    .site-header hr { border: none; border-top: 0.5px solid var(--fg); opacity: 0.2; margin: 12px 0; }
+    .site-tagline { font-size: 1.1rem; color: var(--fg-body); letter-spacing: 0.5px; }
+    .site-meta { font-size: 0.95rem; color: var(--fg-muted); margin-top: 8px; letter-spacing: 0.5px; }
+    .site-meta a { color: inherit; text-decoration: none; }
+    .social { padding: 0.5rem 0 1rem 0; }
+    .social a { text-decoration: none; }
+    .about-tags { color: var(--fg-muted); font-size: 0.9rem; }
+
+    [data-theme="dark"] h3 { color: var(--fg); }
+    [data-theme="dark"] strong { color: var(--fg); }
 
   </style>
 
@@ -70,18 +163,20 @@
 
 <body>
 
-  <br>
-  <br>
+  <div class="theme-bar">
+    <button id="theme-toggle" onclick="toggleTheme()" aria-label="Switch to dark mode"></button>
+  </div>
   <div class="container">
-    <br>
-    <div class="d-flex justify-content-center">
-      <h2>Eugenio Noyola Leon ( Keno )</h2>
+    <div class="site-header">
+      <div class="site-name">Keno Leon</div>
+      <div class="site-title">SOFTWARE ENGINEER · AI/ML ENGINEER · QUANT SYSTEMS DEVELOPER</div>
+      <hr>
+      <div class="site-tagline">AI · Quant Finance · Python · Technical Writing</div>
+      <div class="site-meta">k3no.com · Mexico City · Remote · <a href="https://www.linkedin.com/in/kenoleon/" target="_blank">Open to work</a></div>
     </div>
-    <div class="d-flex justify-content-center">
-      <!-- Contact: &nbsp;<b><i><a href="https://twitter.com/_k3no" class="link-dark" target="_blank" style="text-decoration: none">@_k3no</a></i></b> -->
-                  
+    <div class="social">
       <!-- GITHUB -->
-      <a href="https://github.com/KenoLeon" class="link-dark" target="_blank" style="text-decoration: none">
+      <a href="https://github.com/KenoLeon" class="link-dark" target="_blank">
         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
           <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.19 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
         </svg>
@@ -91,7 +186,7 @@
       &nbsp;&nbsp;
       
       <!-- LINKEDIN -->
-      <a href="https://www.linkedin.com/in/kenoleon/" class="link-dark" target="_blank" style="text-decoration: none">
+      <a href="https://www.linkedin.com/in/kenoleon/" class="link-dark" target="_blank">
       <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
         <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
       </svg>
@@ -99,7 +194,7 @@
       <!-- LINKEDIN -->
       &nbsp;&nbsp;
       <!-- MEDIUM -->
-      <a href="https://medium.com/@k3no" class="link-dark" target="_blank" style="text-decoration: none">
+      <a href="https://medium.com/@k3no" class="link-dark" target="_blank">
       <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-medium" viewBox="0 0 16 16">
         <path d="M9.025 8c0 2.485-2.02 4.5-4.513 4.5A4.506 4.506 0 0 1 0 8c0-2.486 2.02-4.5 4.512-4.5A4.506 4.506 0 0 1 9.025 8m4.95 0c0 2.34-1.01 4.236-2.256 4.236S9.463 10.339 9.463 8c0-2.34 1.01-4.236 2.256-4.236S13.975 5.661 13.975 8M16 8c0 2.096-.355 3.795-.794 3.795-.438 0-.793-1.7-.793-3.795 0-2.096.355-3.795.794-3.795.438 0 .793 1.699.793 3.795"/>
       </svg>
@@ -107,7 +202,7 @@
       <!-- MEDIUM -->
       &nbsp;&nbsp;
       <!-- TWITTER-X -->
-      <a href="https://twitter.com/_k3no" class="link-dark" target="_blank" style="text-decoration: none">
+      <a href="https://twitter.com/_k3no" class="link-dark" target="_blank">
         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
           <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
         </svg>
@@ -116,7 +211,7 @@
       &nbsp;&nbsp;
 
       <!-- INSTAGRAM -->
-      <a href="https://www.instagram.com/instakenogram/" class="link-dark" target="_blank" style="text-decoration: none">  
+      <a href="https://www.instagram.com/instakenogram/" class="link-dark" target="_blank">  
       <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
         <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>        
       </svg>
@@ -124,29 +219,136 @@
       <!-- INSTAGRAM -->
       &nbsp;&nbsp;
       <!-- BLUESKY -->
-      <a href="https://bsky.app/profile/k3no.bsky.social" class="link-dark" target="_blank" style="text-decoration: none">      
+      <a href="https://bsky.app/profile/k3no.bsky.social" class="link-dark" target="_blank">      
       <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565C.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479c.815 2.736 3.713 3.66 6.383 3.364q.204-.03.415-.056q-.207.033-.415.056c-3.912.58-7.387 2.005-2.83 7.078c5.013 5.19 6.87-1.113 7.823-4.308c.953 3.195 2.05 9.271 7.733 4.308c4.267-4.308 1.172-6.498-2.74-7.078a9 9 0 0 1-.415-.056q.21.026.415.056c2.67.297 5.568-.628 6.383-3.364c.246-.828.624-5.79.624-6.478c0-.69-.139-1.861-.902-2.206c-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8"/></svg>
     </a>
-    </div>
     </div>
 
     <br>
     <div class="container">
       <h3>About:</h3>
-      <b>AI/Software Researcher & Developer</b> · Writer · Python & Front-End Developer · UI/UX · Solidity · Quantitative Finance · Data Science · Machine Learning      
-      <div style="height: 6px;"></div>
+      Software, AI/ML, and quantitative systems engineer: Python, LLM evaluation and tooling, live ML forecasting (Numerai, since 2017), and published technical writing. Independent technical work and research since 2010. Output: 200+ articles (1.1M+ views on Medium), 4 books, 43 public repos.
+      <div style="height:8px;"></div>
+      <span class="about-tags">AI · Quant Finance · Python · Ethereum · Neuroscience · Technical Writing</span>
+      <div style="height:6px;"></div>
       <div class="resume">
-      <strong>Resume:</strong>      
-      <a href="https://www.k3no.com/colateral/Eugenio_Leon_AI_Researcher_Resume.txt" target="_blank">Plain Text</a> |
-      <a href="https://www.k3no.com/colateral/Eugenio_Leon_AI_Researcher_Resume.pdf" target="_blank">PDF</a>  
+      <strong>Resume:</strong>
+      <a href="https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-28c.txt" target="_blank">Plain Text</a> |
+      <a href="https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-28c.pdf" target="_blank">PDF</a>
+      |
+      <a href="https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-28c.md" target="_blank">Markdown</a>
       </div>
       <br>
     </div>
 
+    <div class="container">
+  <h3>Projects:</h3>
+  <ul class="list-group list-group-flush">
+
+    <li class="list-group-item">
+      <a href="https://kenoleon.github.io/synthetic-cognition-lab/" target="_blank" class="link-dark">
+        <b>Synthetic Cognition Lab</b>
+      </a><br>
+      <small class="text-muted">
+        Open, reproducible experiments on cognitive behaviors in AI models · each shipped with runnable code and a browser bench
+      </small><br>
+      <a href="https://kenoleon.github.io/synthetic-cognition-lab/" target="_blank" class="link-dark">Lab page</a> ·
+      <a href="https://github.com/KenoLeon/synthetic-cognition-lab" target="_blank" class="link-dark">GitHub</a> ·
+      <a href="https://doi.org/10.5281/zenodo.23654739" target="_blank" class="link-dark">First report</a>
+    </li>
+
+    <li class="list-group-item">
+      <a href="https://www.youtube.com/@QuantMatters" target="_blank" class="link-dark">
+        <b>Quant Matters</b>
+      </a><br>
+      <small class="text-muted">
+        Quantitative finance explained from first principles · Season 2 in production
+      </small><br>
+      <a href="https://www.youtube.com/@QuantMatters" target="_blank" class="link-dark">YouTube</a> ·
+      <a href="https://www.patreon.com/c/QuantMatters" target="_blank" class="link-dark">Patreon</a>
+    </li>
+
+    <li class="list-group-item">
+      <a href="https://github.com/KenoLeon/Context-Kit" target="_blank" class="link-dark">
+        <b>Context-Kit</b>
+      </a><br>
+      <small class="text-muted">
+        Minimal file-based context organizer for humans and AI agents · plain markdown · no lock-in
+      </small><br>
+      <a href="https://github.com/KenoLeon/Context-Kit" target="_blank" class="link-dark">GitHub</a>
+    </li>
+
+    <li class="list-group-item">
+      <a href="https://kenoleon.github.io/context-pad/" target="_blank" class="link-dark">
+        <b>Context Pad</b>
+      </a><br>
+      <small class="text-muted">
+        Lightweight markdown reader and scratchpad for working with context files and LLM prompts · no install · runs in any browser
+      </small><br>
+      <a href="https://kenoleon.github.io/context-pad/" target="_blank" class="link-dark">Try it</a> ·
+      <a href="https://github.com/KenoLeon/context-pad" target="_blank" class="link-dark">GitHub</a>
+    </li>
+
+    <li class="list-group-item">
+      <a href="https://github.com/KenoLeon/BubbleUI" target="_blank" class="link-dark">
+        <b>BubbleUI</b>
+      </a><br>
+      <small class="text-muted">
+        Local-first LLM chat UI with context injection, multi-conversation management, and model switching
+      </small><br>
+      <a href="https://github.com/KenoLeon/BubbleUI" target="_blank" class="link-dark">GitHub</a>
+    </li>
+
+  </ul>
+  <br>
+</div>
 
     <div class="container">
-      <h3>Books:</h3>
-      <ul class="list-group list-group-flush">
+      <h3>Books and Papers:</h3>
+      <div class="list-group list-group-flush">
+
+        <!-- Gravity from Touch -->
+    <div class="list-group-item">
+      <a href="https://doi.org/10.5281/zenodo.23654739" target="_blank" class="link-dark">
+  <b>Gravity from Touch: can a language model tell which way is down from touch alone, and admit what touch cannot tell it? (2026)</b>
+</a><br>
+      <small class="text-muted">
+        Synthetic Cognition Lab, first report. In a physics simulation where the right answer is known, an LLM read surface forces correctly ~86% of the time but answered ~28% of questions touch couldn't answer instead of declining.
+      </small><br>
+      <a href="https://doi.org/10.5281/zenodo.23654739" target="_blank" class="link-dark">Zenodo</a> |
+      <a href="https://github.com/KenoLeon/synthetic-cognition-lab" target="_blank" class="link-dark">GitHub</a>
+    </div>
+
+        <!-- EpisodicRAG -->
+    <div class="list-group-item">
+      <a href="/colateral/EpisodicRAG/Noyola-Leon_EpisodicRAG_2026.pdf" target="_blank" class="link-dark">
+  <b>EpisodicRAG: A Controlled Interference Benchmark and a Diagnosed Retrieval Bottleneck in Graph RAG (2026)</b>
+</a><br>      
+      <small class="text-muted">
+        A controlled benchmark for context interference in Graph RAG, and a diagnosed retrieval bottleneck.
+      </small><br>
+      <a href="https://zenodo.org/records/21924967" target="_blank" class="link-dark">Zenodo</a> |
+      <a href="/colateral/EpisodicRAG/Noyola-Leon_EpisodicRAG_2026.pdf" target="_blank" class="link-dark">PDF</a> |
+      <a href="/colateral/EpisodicRAG/Noyola-Leon_EpisodicRAG_2026.md" target="_blank" class="link-dark">Markdown</a> |
+      <a href="https://github.com/KenoLeon/episodic-rag" target="_blank" class="link-dark">GitHub</a>
+    </div>
+
+        <!-- Continuity -->
+    <div class="list-group-item">
+      <a href="/colateral/CONTINUITY-2026-Foundational-Edition.pdf" target="_blank" class="link-dark">
+  <b>Continuity (2026)</b>
+</a><br>
+
+      <small class="text-muted">
+        A system of belief exploring continuity, embodiment, and consciousness.
+      </small><br>
+      <a href="https://archive.org/details/continuity-2026-foundational-edition" target="_blank" class="link-dark">Canonical PDF (Archive.org)</a> ·
+      <a href="https://medium.com/@k3no/continuity-an-introduction-3fd270619ddc" target="_blank" class="link-dark">Introduction</a> ·
+      <a href="https://medium.com/@k3no/continuity-core-text-00940f4ec969" target="_blank" class="link-dark">Core Text</a> ·
+      <a href="https://medium.com/@k3no/continuity-the-extended-essay-c46e37dda1b6" target="_blank" class="link-dark">Extended Essay</a> ·
+      <a href="https://medium.com/@k3no/continuity-iconography-46ab65d5bb87" target="_blank" class="link-dark">Iconography</a>
+    </div>
+
         <a href="https://www.amazon.com/dp/B07JR3KNMX" class="list-group-item link-dark" target="_blank"><b>Conscious
             Artificial Intelligence: Part 1. Foundations</b></a>
         <a href="https://www.amazon.com/dp/1973442558" class="list-group-item link-dark" target="_blank"><b>Ethereum,
@@ -154,10 +356,9 @@
         <a href="https://www.amazon.com/dp/B075PGHX4M" class="list-group-item link-dark" target="_blank"><b>Making a
             simple Neural Network: An Illustrated guide.</b></a>
 
-      </ul>
+      </div>
       <br>
     </div>
-
 
     <div class="container">
       <h3>Articles/Posts: </h3>
@@ -168,34 +369,33 @@
           Show / Filter
         </button>
         <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
-          <li><a class="dropdown-item" href="#" onclick="sort('all');">Show all</a></li>
-          <li><a class="dropdown-item" href="#" onclick="sort('sortAI');">Artificial Intelligence/Neuroscience</a></li>
-          <li><a class="dropdown-item" href="#" onclick="sort('sortPython');">Python</a></li>
-          <li><a class="dropdown-item" href="#" onclick="sort('sortCrypto');">Blockchain/Crypto</a></li>
-          <li><a class="dropdown-item" href="#" onclick="sort('sortDataScience');">DataScience/Quant</a></li>
-          <li><a class="dropdown-item" href="#" onclick="sort('sortFED');">Front End Development</a></li>
-          <li><a class="dropdown-item" href="#" onclick="sort('sortDev');">Software Development/Tech</a></li>
-          <li><a class="dropdown-item" href="#" onclick="sort('sortOTHER');">Editorial/Other</a></li>
+          <li><a class="dropdown-item" href="#" onclick="sort('all'); return false;">Show all</a></li>
+          <li><a class="dropdown-item" href="#" onclick="sort('sortAI'); return false;">Artificial Intelligence/Neuroscience</a></li>
+          <li><a class="dropdown-item" href="#" onclick="sort('sortPython'); return false;">Python</a></li>
+          <li><a class="dropdown-item" href="#" onclick="sort('sortCrypto'); return false;">Blockchain/Crypto</a></li>
+          <li><a class="dropdown-item" href="#" onclick="sort('sortDataScience'); return false;">DataScience/Quant</a></li>
+          <li><a class="dropdown-item" href="#" onclick="sort('sortFED'); return false;">Front End Development</a></li>
+          <li><a class="dropdown-item" href="#" onclick="sort('sortDev'); return false;">Software Development/Tech</a></li>
+          <li><a class="dropdown-item" href="#" onclick="sort('sortOTHER'); return false;">Editorial/Other</a></li>
         </ul>
       </div>
       <br>
 
-      <!-- SORTING CATEGORIES -->
-      <!-- Python  sort sortPython-->
-      <!-- AI/Neuroscience  sort sortAI-->
-      <!-- Blockchain/Crypto  sort sortCrypto-->
-      <!-- Datascience/Quant  sort sortDataScience-->
-      <!-- Software Development/Tech sort sortDev-->
-      <!-- Front End Development sort sortFED-->
-      <!-- Other / Editorial sort sortOTHER-->
+      <!-- Each article: <a href="URL" class="list-group-item link-dark sort CATEGORY" target="_blank">Title</a>
+           CATEGORY (one or more): sortAI (AI/Neuroscience), sortPython, sortCrypto (Blockchain/Crypto),
+           sortDataScience (Data Science/Quant), sortDev (Software Development/Tech),
+           sortFED (Front End Development), sortOTHER (Editorial/Other) -->
 
+      <div class="list-group list-group-flush">
+          <a href="https://medium.com/@k3no/intention-is-all-that-is-left-feb188c92f7b?sharedUserId=k3no" class="list-group-item link-dark sort sortAI" target="_blank">Intention is all that is left.</a>
+        <a href="https://medium.com/@k3no/the-ai-tooling-landscape-in-2026-d87d20170732" class="list-group-item link-dark sort sortAI" target="_blank">The AI Tooling Landscape in 2026</a>
+        <a href="https://medium.com/@k3no/can-ai-get-you-a-job-3be29327d9ef" class="list-group-item link-dark sort sortAI" target="_blank">Can AI get you a job ?</a>
 
-      <ul class="list-group list-group-flush">
-        <!-- <a href="" class="list-group-item link-dark" target="_blank"></a> -->
-        <!-- <a href="" class="list-group-item link-dark" target="_blank"></a> -->
-         <a href="https://medium.com/@k3no/embodied-speech-for-ais-2766508a4a47" class="list-group-item link-dark" target="_blank">Embodied Speech for AIs</a>
+        <a href="https://medium.com/@k3no/every-ai-session-meets-you-for-the-first-time-9b92f3efcdd8" class="list-group-item link-dark sort sortAI"  target="_blank">Every AI session Meets You for the First Time</a>
+        <a href="https://medium.com/@k3no/when-ai-takes-your-job-3859034ce560" class="list-group-item link-dark sort sortAI" target="_blank">When AI takes your job</a>
+         <a href="https://medium.com/@k3no/embodied-speech-for-ais-2766508a4a47" class="list-group-item link-dark sort sortAI" target="_blank">Embodied Speech for AIs</a>
          <a href="https://k3no.medium.com/embodied-llms-c8866619f9a9" class="list-group-item link-dark sort sortAI" target="_blank">Embodied LLMs.</a>
-         <a href="https://medium.com/@k3no/organizing-your-ai-generated-code-261c35584f1b" class="list-group-item link-dark Tech sort sortDev sortAI" target="_blank">Organizing Your AI-Generated Code</a>
+         <a href="https://medium.com/@k3no/organizing-your-ai-generated-code-261c35584f1b" class="list-group-item link-dark sort sortDev sortAI" target="_blank">Organizing Your AI-Generated Code</a>
          <a href="https://k3no.medium.com/be-kind-to-all-versions-of-you-c71deaa6366f" class="list-group-item link-dark sort sortOTHER" target="_blank">Be kind to all versions of you.</a>
         
         <a href="https://medium.com/@k3no/human-labor-ai-and-robotics-35af4712d3f4" class="list-group-item link-dark sort sortAI" target="_blank">Human Labor, AI and Robotics</a>
@@ -353,8 +553,6 @@ System 02 Basic Movement</a>
           target="_blank">*args & **kwargs in Python</a>
         <a href="https://k3no.medium.com/the-art-of-getting-bored-7e8f070f0aad" class="list-group-item link-dark sort sortOTHER"
           target="_blank">The Art of Getting Bored.</a>
-        <!-- <a href="https://k3no.medium.com/the-god-of-dogs-c623e6a28ff9" class="list-group-item link-dark"
-          target="_blank">The God of Dogs…</a> -->
         <a href="https://medium.com/swlh/classes-subclasses-in-python-12b6013d9f3" class="list-group-item link-dark sort sortPython"
           target="_blank">Classes & Subclasses in Python</a>
         <a href="https://k3no.medium.com/of-masks-and-spreading-germs-1db24ae041f9" class="list-group-item link-dark sort sortOTHER"
@@ -470,7 +668,6 @@ System 02 Basic Movement</a>
         <a href="https://medium.com/hackernoon/numerai-walkthrough-quantitative-analysis-machine-learning-for-fun-and-profit-3dcdccabd920"
           class="list-group-item link-dark sort sortDataScience" target="_blank">Numerai walkthrough: Quantitative Analysis & Machine
           learning for fun and profit.</a>
-        <!-- <a href="https://blog.prototypr.io/marvelous-designer-for-fashion-design-6169eb7cdc3a" class="list-group-item link-dark" target="_blank">Marvelous Designer for fashion design</a> -->
         <a href="https://becominghuman.ai/making-a-simple-neural-network-classification-2449da88c77e"
           class="list-group-item link-dark sort sortAI" target="_blank">Making a Simple Neural Network : Classification</a>
         <a href="https://k3no.medium.com/quick-take-on-invision-for-ui-ux-prototyping-8442e8ca0c50"
@@ -557,8 +754,7 @@ System 02 Basic Movement</a>
         <a href="https://kenoleon.github.io/Front-End-Web-Dev-UI-UX/more-angularJS-code-samples"
           class="list-group-item link-dark sort sortFED" target="_blank">More AngularJS introductory code samples.</a>
 
-
-      </ul>
+      </div>
     </div>
     <br>
     <div class="container">
@@ -569,6 +765,7 @@ System 02 Basic Movement</a>
     </div>
     <br>
     <br>
+  </div>
 </body>
 
 </html>

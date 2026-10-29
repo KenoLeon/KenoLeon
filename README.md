@@ -1,27 +1,38 @@
 # Keno Leon
 
-Software Engineer, AI/ML Engineer, and Quant Systems Developer · Writer · Python · Solidity · UI/UX
+Software Engineer · AI/ML Engineer · Quant Systems Developer · Writer
 
-Resume: [Plain Text](https://www.k3no.com/colateral/Keno_Leon_Resume_2026.txt) · [PDF](https://www.k3no.com/colateral/Keno_Leon_Resume_2026.pdf) · [Markdown](https://www.k3no.com/colateral/Keno_Leon_Resume_2026.md)
+Self-taught engineer who learns by building. I tend to pick up a technology early, make something that works, and write up what I learned. That's 200+ articles so far, from Python and Ethereum to neural networks and LLMs.
+
+Resume: [Plain Text](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-28c.txt) · [PDF](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-28c.pdf) · [Markdown](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-28c.md)
 
 | Domain | Evidence |
 |---|---|
+| LLM evaluation | Synthetic Cognition Lab · Gravity from Touch report · runnable browser benches · **2026** |
+| LLM application tooling | BubbleUI · Context-Kit · context-pad · EpisodicRAG benchmark · **2023** |
+| Numerai quant tournament | Live weekly ML scoring since 2017 · 100+ models |
 | Machine consciousness (CAI) | 22-part series · published book · running Python implementations · **2018** |
-| Ethereum / Solidity | 43-star repo · book · 12-part series · live exploit forensics · **2017** |
-| Numerai quant tournament | 9 years live weekly ML scoring · 100+ models · **2017** |
-| LLM application tooling | BubbleUI · Context-Kit · shipped products |
+| Ethereum / Solidity | Book + companion repo · 12-part series · live exploit forensics · **2017** |
 
 ---
 
 ## Currently building
-- **[context-pad](https://github.com/KenoLeon/context-pad)** — 
-  lightweight markdown reader and scratchpad for working 
-  with context files and LLM prompts · no install, 
-  runs in any browser
+- **[Synthetic Cognition Lab](https://kenoleon.github.io/synthetic-cognition-lab/)** — open, reproducible experiments on cognitive behaviors in AI models, each shipped with runnable code and a browser bench · [GitHub](https://github.com/KenoLeon/synthetic-cognition-lab)
+- **[context-pad](https://github.com/KenoLeon/context-pad)** — lightweight markdown reader and scratchpad for working with context files and LLM prompts · no install, runs in any browser
 - **[Context-Kit](https://github.com/KenoLeon/Context-Kit)** — minimal file-based context organizer for humans and AI agents
 - **[BubbleUI](https://github.com/KenoLeon/BubbleUI)** — local-first LLM chat UI with context injection and model switching
-- **[Quant Matters](https://www.youtube.com/@quantmatters)** — quantitative finance explained from first principles · Season 2 in production
+- **[Quant Matters](https://www.youtube.com/@QuantMatters)** — quantitative finance explained from first principles · Season 2 in production
 - **Binance/Polymarket trading bot** — systematic BTC scalping · backtesting → paper trading
+
+---
+
+## Research
+
+**[Gravity from Touch: can a language model tell which way is down from touch alone, and admit what touch cannot tell it? (2026)](https://doi.org/10.5281/zenodo.23654739)** — Synthetic Cognition Lab, first report. In a physics simulation where the right answer is known, an LLM read surface forces correctly ~86% of the time but answered ~28% of questions touch couldn't answer instead of declining.
+[Zenodo](https://doi.org/10.5281/zenodo.23654739) · [GitHub](https://github.com/KenoLeon/synthetic-cognition-lab)
+
+**[EpisodicRAG: A Controlled Interference Benchmark and a Diagnosed Retrieval Bottleneck in Graph RAG (2026)](https://k3no.com/colateral/EpisodicRAG/Noyola-Leon_EpisodicRAG_2026.pdf)** — a controlled benchmark for context interference in Graph RAG, and a diagnosed retrieval bottleneck.
+[Zenodo](https://zenodo.org/records/21924967) · [PDF](https://k3no.com/colateral/EpisodicRAG/Noyola-Leon_EpisodicRAG_2026.pdf) · [Markdown](https://k3no.com/colateral/EpisodicRAG/Noyola-Leon_EpisodicRAG_2026.md) · [GitHub](https://github.com/KenoLeon/episodic-rag)
 
 ---
 
@@ -29,25 +40,20 @@ Resume: [Plain Text](https://www.k3no.com/colateral/Keno_Leon_Resume_2026.txt) �
 
 | Repo | What it is |
 |---|---|
-| [Ethereum-Tokens-Smart-Contracts](https://github.com/KenoLeon/Ethereum-Tokens-Smart-Contracts-Notes-on-Getting-Started) | Solidity from zero to ERC20 + Parity exploit forensics · 43 ★ |
-| [NumeraiKeras](https://github.com/KenoLeon/NumeraiKeras) | Keras regression pipeline for live Numerai tournament · 11 ★ |
+| [synthetic-cognition-lab](https://github.com/KenoLeon/synthetic-cognition-lab) | LLM evaluation experiments with browser benches · Gravity from Touch |
+| [episodic-rag](https://github.com/KenoLeon/episodic-rag) | Controlled interference benchmark for Graph RAG |
 | [BubbleUI](https://github.com/KenoLeon/BubbleUI) | Local-first LLM chat UI · context injection · model switching |
+| [NumeraiKeras](https://github.com/KenoLeon/NumeraiKeras) | Keras regression pipeline for live Numerai tournament |
+| [Ethereum-Tokens-Smart-Contracts](https://github.com/KenoLeon/Ethereum-Tokens-Smart-Contracts-Notes-on-Getting-Started) | Companion repo to the book · Solidity from zero to ERC20 + Parity exploit forensics |
 | [3D-Virtual-AI-Environments](https://github.com/KenoLeon/3D-Virtual-AI-Environments) | 10 browser rooms testing AI behavior from Brownian motion to maze solving |
 | [crowcrow](https://github.com/KenoLeon/crowcrow) | Parametric articulatory speech synthesizer · full vocal tract in Web Audio API |
 | [Context-Kit](https://github.com/KenoLeon/Context-Kit) | File-based context management for LLM workflows |
 
 ---
 
-## Research
-**[EpisodicRAG: A Controlled Interference Benchmark and a Diagnosed Retrieval Bottleneck in Graph RAG (2026)](https://k3no.com/colateral/EpisodicRAG/Noyola-Leon_EpisodicRAG_2026.pdf)** — a controlled benchmark for context interference in Graph RAG, and a diagnosed retrieval bottleneck.
-[Zenodo](https://zenodo.org/records/21924967)
-[PDF](https://k3no.com/colateral/EpisodicRAG/Noyola-Leon_EpisodicRAG_2026.pdf) · [Markdown](https://k3no.com/colateral/EpisodicRAG/Noyola-Leon_EpisodicRAG_2026.md) · [GitHub](https://github.com/KenoLeon/episodic-rag)
-
----
-
 ## Writing
 
-**195 published articles** across AI, Python, quant finance, Ethereum, and neuroscience.
+**200+ published articles** (1.1M+ views on Medium) across AI, Python, quant finance, Ethereum, and neuroscience · **931k people reached** on [Stack Overflow](https://stackoverflow.com/users/7010830/keno)
 
 Selected high-signal pieces:
 - [Making Data Trees in Python](https://medium.com/swlh/making-data-trees-in-python-3a3ceb050cfd) — 145K views
@@ -71,12 +77,12 @@ Selected high-signal pieces:
 
 ## Stack
 
-`Python` `JavaScript` `node` `Solidity` `TensorFlow/Keras` `Three.js` `PyAudio/FFT` `Web3.js` `Hardhat` `OpenCV`
+`Python` `JavaScript` `node` `Solidity` `TensorFlow/Keras` `Three.js` `PyAudio/FFT` `Web3.js` `Hardhat` `OpenCV` `LLM evaluation`
 
 ---
 
 ## Connect
 
-[k3no.com](https://k3no.com) · [LinkedIn](https://www.linkedin.com/in/kenoleon/) · [Medium](https://medium.com/@k3no) · Mexico City · Remote
+[k3no.com](https://k3no.com) · [LinkedIn](https://www.linkedin.com/in/kenoleon/) · [Medium](https://medium.com/@k3no) · [Stack Overflow](https://stackoverflow.com/users/7010830/keno) · [YouTube](https://www.youtube.com/@QuantMatters) · me@k3no.com · Mexico City · Remote
 
-> *Open to remote contract and full-time opportunities — AI systems, quant tooling, developer relations, technical writing.*
+> *Open to remote contract and full-time opportunities — AI systems, LLM evaluation, quant tooling, developer relations, technical writing.*
