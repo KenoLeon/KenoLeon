@@ -4,7 +4,7 @@ AI Research · Evaluation · Engineering
 
 Self-taught engineer who learns by building. I tend to pick up a technology early, make something that works, and write up what I learned. That's 200+ articles so far, from Python and Ethereum to neural networks and LLMs.
 
-Resume: [Plain Text](https://www.k3no.com/colateral/Noyola_Leon_Resume_NEWBUILD.txt) · [PDF](https://www.k3no.com/colateral/Noyola_Leon_Resume_NEWBUILD.pdf) · [Markdown](https://www.k3no.com/colateral/Noyola_Leon_Resume_NEWBUILD.md)
+Resume: [Plain Text](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-12-09.txt) · [PDF](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-12-09.pdf) · [Markdown](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-12-09.md)
 
 | Domain | Evidence |
 |---|---|
