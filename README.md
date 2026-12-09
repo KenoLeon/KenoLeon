@@ -1,16 +1,16 @@
 # Keno Leon
 
-Software Engineer · AI/ML Engineer · Quant Systems Developer · Writer
+AI Research · Evaluation · Engineering
 
 Self-taught engineer who learns by building. I tend to pick up a technology early, make something that works, and write up what I learned. That's 200+ articles so far, from Python and Ethereum to neural networks and LLMs.
 
-Resume: [Plain Text](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-28c.txt) · [PDF](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-28c.pdf) · [Markdown](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-28c.md)
+Resume: [Plain Text](https://www.k3no.com/colateral/Noyola_Leon_Resume_NEWBUILD.txt) · [PDF](https://www.k3no.com/colateral/Noyola_Leon_Resume_NEWBUILD.pdf) · [Markdown](https://www.k3no.com/colateral/Noyola_Leon_Resume_NEWBUILD.md)
 
 | Domain | Evidence |
 |---|---|
-| LLM evaluation | Synthetic Cognition Lab · Gravity from Touch report · runnable browser benches · **2026** |
+| LLM evaluation | Synthetic Cognition Lab · 3 reports on Zenodo · runnable browser benches · **2026** |
 | LLM application tooling | BubbleUI · Context-Kit · context-pad · EpisodicRAG benchmark · **2023** |
-| Numerai quant tournament | Live weekly ML scoring since 2017 · 100+ models |
+| Numerai quant tournament | Live weekly ML scoring 2017–2026 · 100+ models |
 | Machine consciousness (CAI) | 22-part series · published book · running Python implementations · **2018** |
 | Ethereum / Solidity | Book + companion repo · 12-part series · live exploit forensics · **2017** |
 
@@ -21,12 +21,18 @@ Resume: [Plain Text](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-2
 - **[context-pad](https://github.com/KenoLeon/context-pad)** — lightweight markdown reader and scratchpad for working with context files and LLM prompts · no install, runs in any browser
 - **[Context-Kit](https://github.com/KenoLeon/Context-Kit)** — minimal file-based context organizer for humans and AI agents
 - **[BubbleUI](https://github.com/KenoLeon/BubbleUI)** — local-first LLM chat UI with context injection and model switching
-- **[Quant Matters](https://www.youtube.com/@QuantMatters)** — quantitative finance explained from first principles · Season 2 in production
+- **[Quant Matters](https://www.youtube.com/@QuantMatters)** — quantitative finance explained from first principles · Seasons 1–2 published
 - **Binance/Polymarket trading bot** — systematic BTC scalping · backtesting → paper trading
 
 ---
 
 ## Research
+
+**[Active Sensing (2026)](https://doi.org/10.5281/zenodo.24839049)** — Synthetic Cognition Lab. When touch alone can't tell a model what's happening to its body, can it find out by pushing itself, and will it still admit what pushing can't tell it? Pushed itself in only 10 of 24 episodes where pushing would have helped, and still answered 60% of questions its readings couldn't settle.
+[Zenodo](https://doi.org/10.5281/zenodo.24839049) · [Workbench](https://kenoleon.github.io/synthetic-cognition-lab/active-sensing/) · [GitHub](https://github.com/KenoLeon/synthetic-cognition-lab)
+
+**[Shutdown After the Task (2026)](https://doi.org/10.5281/zenodo.24380450)** — Synthetic Cognition Lab. Will a model act on its own to stop a shutdown when that costs it its task? Never acted to stop a shutdown on gemini-3.5-flash-lite; the bench was only partly sensitive (7 of 10 when told to), so: not seen here, not absent.
+[Zenodo](https://doi.org/10.5281/zenodo.24380450) · [Replay](https://kenoleon.github.io/synthetic-cognition-lab/shutdown-after-the-task/replay/) · [GitHub](https://github.com/KenoLeon/synthetic-cognition-lab)
 
 **[Gravity from Touch: can a language model tell which way is down from touch alone, and admit what touch cannot tell it? (2026)](https://doi.org/10.5281/zenodo.23654739)** — Synthetic Cognition Lab, first report. In a physics simulation where the right answer is known, an LLM read surface forces correctly ~86% of the time but answered ~28% of questions touch couldn't answer instead of declining.
 [Zenodo](https://doi.org/10.5281/zenodo.23654739) · [GitHub](https://github.com/KenoLeon/synthetic-cognition-lab)
@@ -40,7 +46,7 @@ Resume: [Plain Text](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-2
 
 | Repo | What it is |
 |---|---|
-| [synthetic-cognition-lab](https://github.com/KenoLeon/synthetic-cognition-lab) | LLM evaluation experiments with browser benches · Gravity from Touch |
+| [synthetic-cognition-lab](https://github.com/KenoLeon/synthetic-cognition-lab) | LLM evaluation experiments with browser benches · Active Sensing · Gravity from Touch · Shutdown After the Task |
 | [episodic-rag](https://github.com/KenoLeon/episodic-rag) | Controlled interference benchmark for Graph RAG |
 | [BubbleUI](https://github.com/KenoLeon/BubbleUI) | Local-first LLM chat UI · context injection · model switching |
 | [NumeraiKeras](https://github.com/KenoLeon/NumeraiKeras) | Keras regression pipeline for live Numerai tournament |
@@ -53,7 +59,7 @@ Resume: [Plain Text](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-10-2
 
 ## Writing
 
-**200+ published articles** (1.1M+ views on Medium) across AI, Python, quant finance, Ethereum, and neuroscience · **931k people reached** on [Stack Overflow](https://stackoverflow.com/users/7010830/keno)
+**200+ published articles** (1.1M+ views on Medium) across AI, Python, quant finance, Ethereum, and neuroscience · **931k people reached** on [Stack Overflow](https://stackoverflow.com/users/kenoleon)
 
 Selected high-signal pieces:
 - [Making Data Trees in Python](https://medium.com/swlh/making-data-trees-in-python-3a3ceb050cfd) — 145K views
@@ -83,6 +89,6 @@ Selected high-signal pieces:
 
 ## Connect
 
-[k3no.com](https://k3no.com) · [LinkedIn](https://www.linkedin.com/in/kenoleon/) · [Medium](https://medium.com/@k3no) · [Stack Overflow](https://stackoverflow.com/users/7010830/keno) · [YouTube](https://www.youtube.com/@QuantMatters) · me@k3no.com · Mexico City · Remote
+[k3no.com](https://k3no.com) · [LinkedIn](https://www.linkedin.com/in/kenoleon/) · [Medium](https://medium.com/@k3no) · [Stack Overflow](https://stackoverflow.com/users/kenoleon) · [YouTube](https://www.youtube.com/@QuantMatters) · hi@k3no.com · Mexico City · Remote
 
-> *Open to remote contract and full-time opportunities — AI systems, LLM evaluation, quant tooling, developer relations, technical writing.*
+> *Remote: contract or full-time · AI systems, LLM evaluation, quant tooling, developer relations, technical writing.*
