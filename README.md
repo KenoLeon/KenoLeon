@@ -8,8 +8,9 @@ Resume: [Plain Text](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-12-0
 
 | Domain | Evidence |
 |---|---|
-| LLM evaluation | Synthetic Cognition Lab · 3 reports on Zenodo · runnable browser benches · **2026** |
+| LLM evaluation | Synthetic Cognition Lab · 4 reports on Zenodo · runnable browser benches · **2026** |
 | LLM application tooling | BubbleUI · Context-Kit · context-pad · EpisodicRAG benchmark · **2023** |
+| Agent-team engineering | Planner and implementer agent teams that ship · I set intent, review, QA and direction · the Lab is built this way · **2026** |
 | Numerai quant tournament | Live weekly ML scoring 2017–2026 · 100+ models |
 | Machine consciousness (CAI) | 22-part series · published book · running Python implementations · **2018** |
 | Ethereum / Solidity | Book + companion repo · 12-part series · live exploit forensics · **2017** |
@@ -17,12 +18,8 @@ Resume: [Plain Text](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-12-0
 ---
 
 ## Currently building
-- **[Synthetic Cognition Lab](https://kenoleon.github.io/synthetic-cognition-lab/)** — open, reproducible experiments on cognitive behaviors in AI models, each shipped with runnable code and a browser bench · [GitHub](https://github.com/KenoLeon/synthetic-cognition-lab)
-- **[context-pad](https://github.com/KenoLeon/context-pad)** — lightweight markdown reader and scratchpad for working with context files and LLM prompts · no install, runs in any browser
-- **[Context-Kit](https://github.com/KenoLeon/Context-Kit)** — minimal file-based context organizer for humans and AI agents
-- **[BubbleUI](https://github.com/KenoLeon/BubbleUI)** — local-first LLM chat UI with context injection and model switching
-- **[Quant Matters](https://www.youtube.com/@QuantMatters)** — quantitative finance explained from first principles · Seasons 1–2 published
-- **Binance/Polymarket trading bot** — systematic BTC scalping · backtesting → paper trading
+- **[Synthetic Cognition Lab](https://kenoleon.github.io/synthetic-cognition-lab/)** — open, reproducible experiments on cognitive behaviors in AI models, each shipped with runnable code and a browser bench · [GitHub](https://github.com/KenoLeon/synthetic-cognition-lab) · [Case study](https://k3no.com/work/synthetic-cognition-lab/)
+- **[Quant Matters](https://www.youtube.com/@QuantMatters)** — quantitative finance explained from first principles · Seasons 1–2 published · Season 3 from January 2027
 
 ---
 
@@ -54,6 +51,7 @@ Resume: [Plain Text](https://www.k3no.com/colateral/Noyola_Leon_Resume_2026-12-0
 | [3D-Virtual-AI-Environments](https://github.com/KenoLeon/3D-Virtual-AI-Environments) | 10 browser rooms testing AI behavior from Brownian motion to maze solving |
 | [crowcrow](https://github.com/KenoLeon/crowcrow) | Parametric articulatory speech synthesizer · full vocal tract in Web Audio API |
 | [Context-Kit](https://github.com/KenoLeon/Context-Kit) | File-based context management for LLM workflows |
+| [context-pad](https://github.com/KenoLeon/context-pad) | Markdown reader and scratchpad for context files and LLM prompts · runs in any browser |
 
 ---
 
@@ -68,7 +66,7 @@ Selected high-signal pieces:
 - [Giving LLMs Episodic Memories](https://k3no.medium.com/giving-llms-episodic-memories-059773b9174b) — LLM memory architecture
 - [Functional Brain Anatomy for AIs](https://k3no.medium.com/functional-brain-anatomy-for-ais-3b6626a2b93) — 7-part neuroscience series
 
-→ [Full article list on Medium](https://medium.com/@k3no)
+→ [Full article list](https://k3no.com/writing/)
 
 ---
 
@@ -83,12 +81,12 @@ Selected high-signal pieces:
 
 ## Stack
 
-`Python` `JavaScript` `node` `Solidity` `TensorFlow/Keras` `Three.js` `PyAudio/FFT` `Web3.js` `Hardhat` `OpenCV` `LLM evaluation`
+`Python` `JavaScript` `Node.js` `Solidity` `TensorFlow/Keras` `Three.js` `PyAudio/FFT` `Web3.js` `Hardhat` `OpenCV` `LLM evaluation`
 
 ---
 
 ## Connect
 
-[k3no.com](https://k3no.com) · [LinkedIn](https://www.linkedin.com/in/kenoleon/) · [Medium](https://medium.com/@k3no) · [Stack Overflow](https://stackoverflow.com/users/kenoleon) · [YouTube](https://www.youtube.com/@QuantMatters) · hi@k3no.com · Mexico City · Remote
+[k3no.com](https://k3no.com) · [LinkedIn](https://www.linkedin.com/in/kenoleon/) · [Medium](https://medium.com/@k3no) · [Stack Overflow](https://stackoverflow.com/users/kenoleon) · [YouTube](https://www.youtube.com/@QuantMatters) · hi@k3no.com · Mexico City
 
 > *Remote: contract or full-time · AI systems, LLM evaluation, quant tooling, developer relations, technical writing.*
